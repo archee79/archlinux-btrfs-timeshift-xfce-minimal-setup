@@ -9,7 +9,7 @@ A collection of interactive, modular Bash scripts for setting up a clean, lightw
 
 | Script | Target OS | Purpose |
 | :--- | :--- | :--- |
-| **`installation.sh`** | Arch Linux (Live ISO) | Full bare-metal/VM installer supporting UEFI & Legacy BIOS, Timeshift Btrfs subvolumes (`@`, `@home`, `@log`, `@pkg`, `@snapshots`), `grub-btrfs`, and automatic Stage-2 Xfce provisioning. |
+| **`installation.sh`** | Arch Linux (Live ISO) | Full bare-metal/VM installer supporting UEFI & Legacy BIOS, Timeshift Btrfs subvolumes (`@`, `@home`, `@log`, `@pkg`, `@snapshots`), `grub-btrfs`. |
 | **`arch-xfce-postinstall.sh`** | Arch Linux (Existing) | Interactive post-install script to set up minimal Xfce, PipeWire, ZRAM, TLP, browsers, and CLI/media tools. |
 
 ---
